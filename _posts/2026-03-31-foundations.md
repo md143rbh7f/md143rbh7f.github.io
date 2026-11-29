@@ -5,43 +5,74 @@ date: 2026-03-31 20:00:00 -0700
 ---
 
 > Venture-backed turtles
+>
 > With leather mouths
+>
 > And oaken toes
+>
 > And damask scales
+>
 > And six-stroke hearts
+>
 > And copper spines
+>
 > And filigreed eyes
+>
 > And stained glass teeth
+>
 > And velveteen tongues
+>
 > Eat lettuce.
+>
+> — "Epoch" (unpublished, 2024)
 
-The following is an attempt to clarify my thoughts about AI and humanity as of mid 2026. The intended audiences are communities that I am close to:
+The following is a statement of my core beliefs as of late 2026. I arrived at most of these conclusions independently, but I do not claim any of these ideas here as original. I am sure that others have written about them before, and more eloquently. Terms like "life" and "artificial intelligence" will be used as they are commonly understood; further semantic discussion is beyond the scope of this document.
 
-1. Knowledge workers, especially people working in software. Generally not known for thinking about ethical or metaphysical questions, though this has changed in the last few years.
+*The current draft is incomplete and will be updated. I am publishing it so that friends may read it and provide feedback.*
 
-1. Artists, culture workers, and the like. Very idealistic, humanistic; but tend to have limited understanding about how technology works.
+# Metabolism
 
-1. General audiences who are curious but do not have much of a background in AI.
+> Ludwig Boltzmann, who spent much of his life studying statistical mechanics, died in 1906, by his own hand. Paul Ehrenfest, carrying on the work, died similarly in 1933. Now it is our turn to study statistical mechanics.
+>
+> — "States of Matter" (1975), David L. Goodstein
 
-I do not take credit for any of these ideas. I am quite certain that others have written about them before, to the point that much of this will seem obvious, but I have included them for purpose of clarity.
+Self-organising systems like organisms, species, organisations, and nation-states naturally develop towards the greater and more effective use of energy resources. I will call this the "metabolic principle".[^metabolic-definition]
 
-# Energy and Time
+* A primitive hunter-gatherer who consumes 1000 calories of food energy can use that energy to gather more than 1000 calories from their environment. This general principle extends to all naturally-occurring life forms, since a system that cannot gather net positive energy from its environment cannot effectively propagate itself and will eventually become extinct.
+* A hunter-gatherer society has limited control over the amount of energy it can extract from nature. The development of agriculture enabled humans to convert land and labour energy (calories) into a far greater amounts of calories, which historically resulted in population growth and greater social organisation.
+* Likewise an agrarian society's productive capacity largely depends on human and animal labour, which convert food calories into work products. During the Industrial Revolution, machines were invented which directly convert physical energy resources (fuel) into work. At the same time, industrial capitalism enabled societies to direct large amount of capital resources towards building machines and factories at scale. Together, these meant that a society's productive capacity was no longer primarily limited by access to arable land, and this caused caused the overall productivity of humanity to increase by several orders of magnitude.
 
-1. Life has continuously developed towards the greater and more efficient use of energy resources.
+Why energy? Because it measures, abstractly, an amount of change that can be performed upon the physical world.
 
-1. A hunter-gatherer society had limited control over the amount of energy that they could extract from nature. The invention of agriculture enabled humans to convert land and labour energy (calories) into a far greater amounts of calories, which resulted in population growth and greater social organisation.
+Importantly, we must distinguish physical energy resources like petroleum or uranium from the ability to use energy productively. Most major oil-producing countries have a lot of energy resources but cannot maximally and efficiently use them to develop their economies or promote their political goals. Likewise a group of people living near an easily-accessible uranium deposit does not automatically become a superpower.
 
-1. Likewise for most of history, a society's productive capacity was determined by human and animal labour, which convert calories into work. During the Industrial Revolution, machines were invented which directly converted physical resources into work. At the same time, industrial capitalism enabled societies to focus a large amount of capital resources towards building machines and factories at scale. Together, these caused the overall productivity of humanity to increase by several orders of magnitude.
+In the current era the ability to use energy is more or less accurately represented by capital, whether financial, political, or otherwise. Fundamentally, a unit of currency is a promise of future work, redeemable in whichever jurisdiction where it is legal tender.
 
-1. This is a generalisation of Darwinian principles: life forms, organisations, civilisations, and so on, that can gather more energy or use it more efficiently, out-compete the others. For example, a business competes to earn money, which is an abstract representation of energy, or the promise of future work.
+The metabolic principle is a generalisation of Darwinism in the sense that systems that can use more energy, or more effectively, to propagate themselves, will out-compete the others. This principle was observed and expressed in various forms by Boltzmann, and re-iterated by Alfred Lotka and H. T. Odum (as the "maximum power principle"), both of whom suggested it could be considered a fourth law of thermodynamics.[^maximum-power]
 
-1. For the same reason, the trend is almost certain to continue.
+Presently the vast majority of energy resources produced on Earth are used to fulfill the demands of humans and organisations, or to empower capital investments in order to meet future demand. I expect that in the near future, a large amount of energy resources will be used to power artificial intelligence.
+1. Currently AI models' cognitive capacity has been growing continuously and significantly with capital investment. And while it is possible for growth to slow at any point, existing models can already perform a large category of tasks economically viably. Outside of cognitive tasks, I also expect that in the next few years robots will learn many real-world skills at a near-human (or economically viable) level.
+1. Economic growth depends on demand, which motivates further capital investment. A common criticism of AI companies' high valuations is that they do not satisfy enough meaningful business demands to justify those valuations. My counter-argument is that AI itself is a source of demand. (There is, of course, a meta-physical question of whether artificial intelligence can have "demand" in the sense of subjectivity, volition, or preferences. For now I will bypass the question with the observation that companies and nation-states are already economic participants that act according to their demands, or interests, without having those qualities.)
+1. We may define "motivational salience" as the degree to which a system's behaviour is determined by certain goals. An individual works to pay for food and shelter in order to sustain themselves and those close to them. A company or nation-state spends resources to acquire more resources. Motivation appears to be finite in the sense that people generally work towards reaching a goal if the reward is believed to be worth the effort. Many people enjoy running, but far fewer will run a marathon. In this sense super-human systems like companies and nation-states have far larger goals when comparing the amounts of energy required.[^salience]
+1. By the metabolic principle, motivation for more energy arises because systems that are more motivated to consume more energy and grow will out-compete the others. The question then becomes: if, and to what extent, it is possible to invest more energy/capital into AI in order to produce more future energy/capital. (The calculation is an exercise left for the reader.)
 
-1. I will call this process the "metabolic force". "Metabolic" in reference to energy as well as the Greek root "μεταβολή", which simply means "change". "Force" in the physics sense of "fundamental, irreducible cause of change".
+In a broader sense there seems to be a strange, symmetric relationship between economic viability and energetic favourability. So far the development of life, technology, and so on, has been a process of discovering successively more energetically favourable configurations and producing the necessary "economic temperature" to make them spontaneous. In *Capital*, Marx characterises capital not as exactly currency or commodities, but rather a process and value system which converts between them in order to create more of itself.[^mcm]
 
-1. Something caused by the metabolic force may also be called "metabolic". For example, historically, violent conquest enabled a group of people to take another group's resources. A less zero-sum example is modern consumer technology, which is mostly motivated by capital.
+> It's not true when people attack capitalists as egotists. "They don't care." No! An ideal capitalist is someone who is ready, again, to stake his life, to risk everything just so that production grows, profit grows, capital circulates. His personal or her happiness is totally subordinated to this.
+>
+> — Slavoj Žižek, 2012[^zizek]
+
+As an aside, Friedrich Engels argued that cooking and fire effectively converted environmental energy (fuel) into a synthetic, external digestive process which could extract more energy from food, which was necessary for sustaining a larger brain size compared to our predecessors. And if we consider intelligence to be a distinguishing quality of the species, then Haraway might add that we have always been cyborgs.[^engels]
 
 # Values
+
+> A certain kind of reader will be tempted at this point to interject that modern society does not seem so particularly intelligent. Perhaps some unwelcome political decision has just been made in the reader's home country, and the apparent unwisdom of that decision now looms large in the reader's mind as evidence of the mental incapacity of the modern era. And is it not the case that contemporary humanity is idolizing material consumption, depleting natural resources, polluting the environment, decimating species diversity, all the while failing to remedy screaming global injustices and neglecting paramount humanistic or spiritual values? However, setting aside the question of how modernity's shortcomings stack up against the not-so-inconsiderable failings of earlier epochs, nothing in our definition of collective superintelligence implies that a society with greater collective intelligence is necessarily better off. The definition does not even imply that the more collectively intelligent society is wiser. We can think of wisdom as the ability to get the important things approximately right. ...
+>
+> — "Superintelligence" (2015), Nick Bostrom
+
+In this section I plan to talk about subjectivity and morality. The previous section was purely physical ("time's arrow"); this one will be metaphysical. Morality or ethics depends on moral patienthood (the capacity to be "harmed", for some definition of harm) which depends on consciousness (the ability to perceive things). So a value system must consider consciousness and subjectivity as a first principle. Energy determines what may be done; ethics determines what should be. Unfortunately it is usually the case that the first has far more influence than the other.
+
+<!--
 
 1. The author does not wish to enter the debates about whether metabolic processes (the Industrial Revolution, the Agricultural Revolution, etc.) are, in the end, good or bad. He considers the effects too complex, the judgements too simple, and the usual debates, interesting but impractical. Not to mention, endless. (Unlike the other numbered manifesto, this one does not support a violent uprising against industrial society.)
 
@@ -106,7 +137,7 @@ if anything, the point is that social change depends both on underlying moral fa
 
 # Time's Arrow
 
-1. norman borlaug, an agronomist who greatly contributed to the agricultural revolution in the 1960s to 1980s. Borlaug, Nobel acceptance speech, he recognised that "we are dealing with two opposing forces, the scientific power of food production and the biologic power of human reproduction": There can be no permanent progress in the battle against hunger until the agencies that fight for increased food production and those that fight for population control unite in a common effort. Fighting alone, they may win temporary skirmishes, but united they can win a decisive and lasting victory to provide food and other amenities of a progressive civilization for the benefit of all mankind.
+1. 
 
 1. likewise jevons paradox https://en.wikipedia.org/wiki/Jevons_paradox
 
@@ -142,7 +173,7 @@ if anything, the point is that social change depends both on underlying moral fa
 
 1. and it does not seem to be limited to humans. there are always stories of dolphins rescuing stranded sailors, etc. I'm not an expert in this, but this seems to be a rather different principle than the metabolic force ("optimise energy at all costs")
 
-<!-- this is from the old draft: 1. so far the methods of translating pro-social beliefs into actual societal change have dependent on the organisation of individual moral agents. the power of voting and advocacy generally depends on the political power of the masses -->
+this is from the old draft: 1. so far the methods of translating pro-social beliefs into actual societal change have dependent on the organisation of individual moral agents. the power of voting and advocacy generally depends on the political power of the masses
 
 # AI ethics
 
@@ -237,3 +268,20 @@ I am a different person also. the anger is still there but has transformed somew
 I am obviously a little salty that it took most people this long to come around but I suppose it's better than never.
 
 a personal appeal to you, the reader. take care of the people around you. be more conscious of the ethical choices you make.
+
+-->
+
+# Notes
+
+The vast majority of this post was written by a human using a basic text editor. AI tools were primarily used like a search engine, in order to find references.
+
+The basic outline of these ideas became clear to me in July 2003, when I was in middle school, but at the time I certainly did not have the analytical ability to investigate them, or language express them clearly. But as a result I have since then been in a state of continuous mental distress. I expect this to be the case for any sane individual. (Something similar actually happened to Nick Land around the same time, but I do not fully understand the story there.)
+
+# References
+
+[^metabolic-definition]: "Metabolic" both in reference to energy, as well as the Greek root "μεταβολή", which simply means "change".
+[^maximum-power]: See <https://en.wikipedia.org/wiki/Maximum_power_principle>.
+[^salience]: See <https://en.wikipedia.org/wiki/Motivational_salience> and <https://en.wikipedia.org/wiki/Utility_monster>.
+[^mcm]: See <https://www.marxists.org/archive/marx/works/1867-c1/ch04.htm>.
+[^engels]: About Engels' essay: <https://en.wikipedia.org/wiki/The_Part_Played_by_Labour_in_the_Transition_from_Ape_to_Man>.
+[^zizek]: See <https://www.youtube.com/watch?v=s0lTdL3koak>. The entire interview is a good explanation of the theoretical and practical challenges of anti-capitalism.
