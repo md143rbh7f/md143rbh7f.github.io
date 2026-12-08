@@ -89,7 +89,7 @@ One thing that has always frustrated me about Musk, Zuckerberg, et al. is how *l
 >
 > May say Alas but cannot help or pardon.
 >
-> "Spain" (1937), W. H. Auden[^auden-spain]
+> — "Spain" (1937), W. H. Auden[^auden-spain]
 
 There is some overlap between these.
 
