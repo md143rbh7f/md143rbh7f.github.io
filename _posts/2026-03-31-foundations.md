@@ -109,6 +109,8 @@ Solidarity derives from a shared understanding of our individual finiteness. If 
 * Post-humanism, anti-humanism:
 	* This is the Nick Land position. I find it disturbing but I should read more about it. I do find myself sypmathetic though, in the sense that many systems that claim moral authority are incredibly hypocritical. Western liberal democracy can't help but engage in colonialism, etc.
 
+The anthropic principle only guarantees that we are born into a universe which supports our existence; it does not guarantee how long this universe will continue to support our existence.
+
 <!--
 
 1. The author does not wish to enter the debates about whether metabolic processes (the Industrial Revolution, the Agricultural Revolution, etc.) are, in the end, good or bad. He considers the effects too complex, the judgements too simple, and the usual debates, interesting but impractical. Not to mention, endless. (Unlike the other numbered manifesto, this one does not support a violent uprising against industrial society.)
