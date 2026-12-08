@@ -60,7 +60,7 @@ In a broader sense there seems to be a strange, symmetric relationship between e
 
 > It's not true when people attack capitalists as egotists. "They don't care." No! An ideal capitalist is someone who is ready, again, to stake his life, to risk everything just so that production grows, profit grows, capital circulates. His personal or her happiness is totally subordinated to this.
 >
-> — Slavoj Žižek, 2012[^zizek]
+> — Interview with Slavoj Žižek (2012)[^zizek]
 
 As an aside, Friedrich Engels argued that cooking and fire effectively converted environmental energy (fuel) into a synthetic, external digestive process which could extract more energy from food, which was necessary for sustaining a larger brain size compared to our predecessors. And if we consider intelligence to be a distinguishing quality of the species, then Haraway might add that we have always been cyborgs.[^engels]
 
