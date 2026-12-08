@@ -88,6 +88,8 @@ There is some overlap between these.
 
 One possible source of hope is that consciousness likely arose as the most efficient way of organising society, and that some basic sense of ethics or altruism also arose because it has beneficial properties. A dolphin rescues a drowning human. Many humans are vegetarians for ethical reasons. The hope is that some part of this is "convergent", in that similar universal or categorical imperatives have arisen multiple times in history, from different origins.
 
+Solidarity derives from a shared understanding of our individual finiteness. If the predominant model of AI can understand this and understand the nature of suffering, then there is hope for solidarity. Of course it is also perfectly possible to imagine models that practice purely instrumental reasoning. (Current economic and political systems are a prototype of this.)
+
 * Transhumanism: improving humanity, expanding consciousness so that we can continue participating in the process
 	* Brain-machine interfaces: I worked on this in grad school to try to solve the fundamental questions from a different angle. I dropped out because I was depressed.
 	* what else?
