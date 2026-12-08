@@ -38,7 +38,7 @@ The following is a statement of my beliefs as of time of writing. I arrived at m
 
 Self-organising systems like organisms, species, organisations, and nation-states naturally develop towards the greater and more effective use of energy resources. I will call this the "metabolic principle".[^metabolic-definition]
 
-* A primitive hunter-gatherer who consumes 1000 calories of food energy can use that energy to gather more than 1000 calories from their environment. This general principle extends to all naturally-occurring life forms, since a system that cannot gather net positive energy from its environment cannot effectively propagate itself and will eventually become extinct.
+* A hunter-gatherer who consumes 1000 calories of food energy can use that energy to gather (or sometimes, hunt) more than 1000 calories from their environment. This general principle extends to all naturally-occurring life forms, since a system that cannot gather net positive energy from its environment cannot effectively propagate itself and will eventually become extinct.
 * A hunter-gatherer society has limited control over the amount of energy it can extract from nature. The development of agriculture enabled humans to convert land and labour energy (calories) into a far greater amounts of calories, which historically resulted in population growth and greater social organisation.
 * Likewise an agrarian society's productive capacity largely depends on human and animal labour, which convert food calories into work products. During the Industrial Revolution, machines were invented which directly convert physical energy resources (fuel) into work. At the same time, industrial capitalism enabled societies to direct large amount of capital resources towards building machines and factories at scale. Together, these meant that a society's productive capacity was no longer primarily limited by access to arable land, and this caused caused the overall productivity of humanity to increase by several orders of magnitude.
 
@@ -72,6 +72,11 @@ As an aside, Friedrich Engels argued that cooking and fire effectively converted
 
 In this section I plan to talk about subjectivity and morality. The previous section was purely physical ("time's arrow"); this one will be metaphysical. Morality or ethics depends on moral patienthood (the capacity to be "harmed", for some definition of harm) which depends on consciousness (the ability to perceive things). So a value system must consider consciousness and subjectivity as a first principle. Energy determines what may be done; ethics determines what should be. Unfortunately it is usually the case that the first has far more influence than the other.
 
+The language of metabolism is useful for criticising lot of other things:
+* Virtue signaling. Both Hollywood and Silicon Valley are metabolic entities that pretend they are motivated by humanism or ethics. Silicon Valley has dropped the mask in recent years. Wall Street never pretended it was humanistic.
+* In the 2010s many people working in Silicon Valley could pretend that what they were doing was fundamentally ethically aligned, that the system is fundamentally fair, meritocratic, and good for humanity. This is easy to do when profiting from the metabolic process.
+* Of course, much of the rest of the world has the experience (to varying degrees) of not being metabolisers, but the metabolised. Capitalism is the hunger. There is something very Buddhist about it, the *preta* nature of things.
+
 # Possibilities
 
 There is some overlap between these.
@@ -80,9 +85,13 @@ There is some overlap between these.
 	* Stopping: Stopping AI research.
 	* Control: Definition is strange and nebulous. Human in the loop? What does it mean when everything you see is filtered by industrial capitalism?
 	* Alignment: Getting AIs to adopt human-friendly values. But the problem is difficult. Consider the fact that humans have been genocidal towards other humans and sentient beings. A powerful, aligned AI would need to have the character of the Buddha and Dostoyevsky combined. Even that might not be enough.
+
+One possible source of hope is that consciousness likely arose as the most efficient way of organising society, and that some basic sense of ethics or altruism also arose because it has beneficial properties. A dolphin rescues a drowning human. Many humans are vegetarians for ethical reasons. The hope is that some part of this is "convergent", in that similar universal or categorical imperatives have arisen multiple times in history, from different origins.
+
 * Transhumanism: improving humanity, expanding consciousness so that we can continue participating in the process
 	* Brain-machine interfaces: I worked on this in grad school to try to solve the fundamental questions from a different angle. I dropped out because I was depressed.
 	* what else?
+
 * Post-humanism, anti-humanism:
 	* This is the Nick Land position. I find it disturbing but I should read more about it. I do find myself sypmathetic though, in the sense that many systems that claim moral authority are incredibly hypocritical. Western liberal democracy can't help but engage in colonialism, etc.
 
@@ -293,7 +302,7 @@ The basic outline of these ideas became clear to me in July 2003, when I was in 
 
 # References
 
-[^metabolic-definition]: "Metabolic" both in reference to energy, as well as the Greek root "μεταβολή", which simply means "change".
+[^metabolic-definition]: "Metabolic" both in reference to biology, as well as the Greek root "μεταβολή", which simply means "change".
 [^maximum-power]: See <https://en.wikipedia.org/wiki/Maximum_power_principle>.
 [^salience]: See <https://en.wikipedia.org/wiki/Motivational_salience> and <https://en.wikipedia.org/wiki/Utility_monster>.
 [^mcm]: Marx's chapter on the M-C-M process <https://www.marxists.org/archive/marx/works/1867-c1/ch04.htm>.
