@@ -26,7 +26,7 @@ date: 2026-03-31 20:00:00 -0700
 >
 > — "Epoch" (unpublished, 2024)
 
-The following is a statement of my core beliefs as of late 2026. I arrived at most of these conclusions independently, but I do not claim any of these ideas here as original. I am sure that others have written about them before, and more eloquently. Terms like "life" and "artificial intelligence" will be used as they are commonly understood; further semantic discussion is beyond the scope of this document.
+The following is a statement of my beliefs as of time of writing. I arrived at most of these conclusions independently, but I do not claim any of these ideas here as original. I am sure that others have written about them before, and more eloquently. Terms like "life" and "artificial intelligence" will be used as they are commonly understood; further semantic discussion is beyond the scope of this document.
 
 *The current draft is incomplete and will be updated. I am publishing it so that friends may read it and provide feedback.*
 
@@ -282,6 +282,6 @@ The basic outline of these ideas became clear to me in July 2003, when I was in 
 [^metabolic-definition]: "Metabolic" both in reference to energy, as well as the Greek root "μεταβολή", which simply means "change".
 [^maximum-power]: See <https://en.wikipedia.org/wiki/Maximum_power_principle>.
 [^salience]: See <https://en.wikipedia.org/wiki/Motivational_salience> and <https://en.wikipedia.org/wiki/Utility_monster>.
-[^mcm]: See <https://www.marxists.org/archive/marx/works/1867-c1/ch04.htm>.
-[^engels]: About Engels' essay: <https://en.wikipedia.org/wiki/The_Part_Played_by_Labour_in_the_Transition_from_Ape_to_Man>.
+[^mcm]: Marx's chapter on the M-C-M process <https://www.marxists.org/archive/marx/works/1867-c1/ch04.htm>.
 [^zizek]: See <https://www.youtube.com/watch?v=s0lTdL3koak>. The entire interview is a good explanation of the theoretical and practical challenges of anti-capitalism.
+[^engels]: Engels' essay: <https://www.marxists.org/archive/marx/works/1876/part-played-labour/index.htm>.
