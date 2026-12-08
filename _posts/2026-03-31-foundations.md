@@ -77,6 +77,8 @@ The language of metabolism is useful for criticising lot of other things:
 * In the 2010s many people working in Silicon Valley could pretend that what they were doing was fundamentally ethically aligned, that the system is fundamentally fair, meritocratic, and good for humanity. This is easy to do when profiting from the metabolic process.
 * Of course, much of the rest of the world has the experience (to varying degrees) of not being metabolisers, but the metabolised. Capitalism is the hunger. There is something very Buddhist about it, the *preta* nature of things.
 
+One thing that has always frustrated me about Musk, Zuckerberg, et al. is how *little* ambition they have to change things, rather than simply participating in the energy flow which is the default state of the system. The system will optimise itself whether you want it or not! To assert an ethical principle is an act of free will in defiance of this.
+
 # Possibilities
 
 There is some overlap between these.
