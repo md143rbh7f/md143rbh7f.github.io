@@ -84,7 +84,7 @@ There is some overlap between these.
 * Humanism: preserving significant parts of humanity
 	* Stopping: Stopping AI research.
 	* Control: Definition is strange and nebulous. Human in the loop? What does it mean when everything you see is filtered by industrial capitalism?
-	* Alignment: Getting AIs to adopt human-friendly values. But the problem is difficult. Consider the fact that humans have been genocidal towards other humans and sentient beings. A powerful, aligned AI would need to have the character of the Buddha and Dostoyevsky combined. Even that might not be enough.
+	* Alignment: Getting AIs to adopt human-friendly values. But the problem is difficult. Consider the fact that humans have been genocidal towards other humans and sentient beings. A powerful, aligned AI would need to have the character of the Buddha and Dostoyevsky combined. (Even that might not be enough. Stalin was famously a fan of Dostoyevsky.)
 
 One possible source of hope is that consciousness likely arose as the most efficient way of organising society, and that some basic sense of ethics or altruism also arose because it has beneficial properties. A dolphin rescues a drowning human. Many humans are vegetarians for ethical reasons. The hope is that some part of this is "convergent", in that similar universal or categorical imperatives have arisen multiple times in history, from different origins.
 
