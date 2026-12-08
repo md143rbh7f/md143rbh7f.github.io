@@ -306,5 +306,5 @@ The basic outline of these ideas became clear to me in July 2003, when I was in 
 [^maximum-power]: See <https://en.wikipedia.org/wiki/Maximum_power_principle>.
 [^salience]: See <https://en.wikipedia.org/wiki/Motivational_salience> and <https://en.wikipedia.org/wiki/Utility_monster>.
 [^mcm]: Marx's chapter on the M-C-M process <https://www.marxists.org/archive/marx/works/1867-c1/ch04.htm>.
-[^zizek]: See <https://www.youtube.com/watch?v=s0lTdL3koak>. The entire interview is a good explanation of the theoretical and practical challenges of anti-capitalism.
+[^zizek]: See <https://www.youtube.com/watch?v=IgR6uaVqWsQ>. The entire interview is a good explanation of the theoretical and practical challenges of anti-capitalism.
 [^engels]: Engels' essay: <https://www.marxists.org/archive/marx/works/1876/part-played-labour/index.htm>.
