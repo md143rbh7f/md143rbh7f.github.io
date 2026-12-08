@@ -24,11 +24,11 @@ date: 2026-03-31 20:00:00 -0700
 >
 > Eat lettuce.
 >
-> — "Epoch" (unpublished, 2024)
-
-The following is a statement of my beliefs as of time of writing. I arrived at most of these conclusions independently, but I do not claim any of these ideas here as original. I am sure that others have written about them before, and more eloquently. Terms like "life" and "artificial intelligence" will be used as they are commonly understood; further semantic discussion is beyond the scope of this document.
+> — "Epoch" (2024, unpublished)
 
 *The current draft is incomplete and will be updated. I am publishing it so that friends may read it and provide feedback.*
+
+The following is a statement of my beliefs as of time of writing. I arrived at most of these conclusions independently, but I do not claim any of these ideas here as original. I am sure that others have written about them before, and more eloquently. Terms like "life" and "artificial intelligence" will be used as they are commonly understood; further semantic discussion is beyond the scope of this document.
 
 # Metabolism
 
@@ -71,6 +71,20 @@ As an aside, Friedrich Engels argued that cooking and fire effectively converted
 > — "Superintelligence" (2015), Nick Bostrom
 
 In this section I plan to talk about subjectivity and morality. The previous section was purely physical ("time's arrow"); this one will be metaphysical. Morality or ethics depends on moral patienthood (the capacity to be "harmed", for some definition of harm) which depends on consciousness (the ability to perceive things). So a value system must consider consciousness and subjectivity as a first principle. Energy determines what may be done; ethics determines what should be. Unfortunately it is usually the case that the first has far more influence than the other.
+
+# Possibilities
+
+There is some overlap between these.
+
+* Humanism: preserving significant parts of humanity
+	* Stopping: Stopping AI research.
+	* Control: Definition is strange and nebulous. Human in the loop? What does it mean when everything you see is filtered by industrial capitalism?
+	* Alignment: Getting AIs to adopt human-friendly values. But the problem is difficult. Consider the fact that humans have been genocidal towards other humans and sentient beings. A powerful, aligned AI would need to have the character of the Buddha and Dostoyevsky combined. Even that might not be enough.
+* Transhumanism: improving humanity, expanding consciousness so that we can continue participating in the process
+	* Brain-machine interfaces: I worked on this in grad school to try to solve the fundamental questions from a different angle. I dropped out because I was depressed.
+	* what else?
+* Post-humanism, anti-humanism:
+	* This is the Nick Land position. I find it disturbing but I should read more about it. I do find myself sypmathetic though, in the sense that many systems that claim moral authority are incredibly hypocritical. Western liberal democracy can't help but engage in colonialism, etc.
 
 <!--
 
