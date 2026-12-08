@@ -81,6 +81,16 @@ One thing that has always frustrated me about Musk, Zuckerberg, et al. is how *l
 
 # Possibilities
 
+> The stars are dead. The animals will not look.
+>
+> We are left alone with our day, and the time is short, and
+>
+> History to the defeated
+>
+> May say Alas but cannot help or pardon.
+>
+> "Spain" (1937), W. H. Auden[^auden-spain]
+
 There is some overlap between these.
 
 * Humanism: preserving significant parts of humanity
@@ -312,3 +322,4 @@ The basic outline of these ideas became clear to me in July 2003, when I was in 
 [^mcm]: Marx's chapter on the M-C-M process <https://www.marxists.org/archive/marx/works/1867-c1/ch04.htm>.
 [^zizek]: See <https://www.youtube.com/watch?v=IgR6uaVqWsQ>. The entire interview is a good explanation of the theoretical and practical challenges of anti-capitalism.
 [^engels]: Engels' essay: <https://www.marxists.org/archive/marx/works/1876/part-played-labour/index.htm>.
+[^auden-spain]: <https://workersliberty.org/story/2011/09/09/spain-w-h-auden>
